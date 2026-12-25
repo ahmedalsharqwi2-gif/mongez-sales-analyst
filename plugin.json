@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "mongez-sales-analyst",
+  "displayName": "Mongez Sales Analyst",
+  "version": "1.0.0",
+  "description": "Turn a shop's Excel or CSV sales file into an analysis, a written report and a weekly action plan, in Arabic and English. Runs locally, no upload, no API key.",
+  "author": {
+    "name": "Ahmed Alsharqwi",
+    "email": "info@mongezai.online",
+    "url": "https://www.mongezai.online"
+  },
+  "homepage": "https://www.mongezai.online",
+  "repository": "https://github.com/ahmedalsharqwi2-gif/mongez-sales-analyst",
+  "license": "MIT",
+  "keywords": ["mongez", "sales analysis", "sales report", "weekly plan", "excel", "csv", "retail analytics", "تحليل مبيعات", "تقرير مبيعات", "خطة أسبوعية"]
+}
