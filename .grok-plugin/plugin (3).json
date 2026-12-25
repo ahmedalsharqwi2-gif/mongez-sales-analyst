@@ -1,0 +1,16 @@
+{
+  "name": "mongez-sales-analyst",
+  "version": "1.0.0",
+  "description": "Analyze a shop's sales file (Excel/CSV) and get an analysis, a report and a weekly plan in Arabic and English. Local MCP server, no upload, no API key.",
+  "author": {
+    "name": "Ahmed Alsharqwi",
+    "email": "info@mongezai.online"
+  },
+  "homepage": "https://www.mongezai.online",
+  "repository": "https://github.com/ahmedalsharqwi2-gif/mongez-sales-analyst",
+  "license": "MIT",
+  "keywords": ["mongez", "sales-analysis", "sales-report", "weekly-plan", "retail", "excel", "csv", "arabic"],
+  "logo": "assets/logo.svg",
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json"
+}
